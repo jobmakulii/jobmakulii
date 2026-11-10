@@ -1,85 +1,115 @@
-<h3 align="center">
-  Hello World 🌏
-  Mwitah Here
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
+<div align="center">
 
-<!-- Typing SVG -->
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=26&duration=3000&pause=1507&color=A177FE&center=true&width=480&lines=%3C+Living+the+life+I+imagined+%3E;%3C+Smart+Contract+Programmer+%3E;%3C+Front+End+Developer+%3E;%3C+Blockchain+and+Web3.0%2C+WAGMI+!+%3E;%3C+Always+learning+new+stuff+%3E">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20JOB%20MAKULII&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Designer%20%C2%B7%20Algo%20Trading%20Developer%20%C2%B7%20Builder&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
-<!-- Social badges section -->
-<p align='center'>
-  <a href="https://www.linkedin.com/in/jobmwitah/">
-    <!-- <img height="30" src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/linkedin.png?raw=true" alt="Mwitah | LinkedIn"> -->
-  </a>&nbsp;&nbsp;
-  <a href="https://twitter.com/jobmwitah">
-   <!-- <img height="30" src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/twitter.png?raw=true" alt="Mwitah | Twitter"> -->
-  </a>&nbsp;&nbsp;
-  <a href="mailto:jobmwitahupwork@proton.me">
-    <img height="32" src="https://user-images.githubusercontent.com/29790345/184528214-8f168ffd-5a4c-4d30-8d6b-917568924fbb.png?raw=true" alt="Mwitah | Mail">
-  </a>&nbsp;&nbsp;
-<!--   <a href="https://discordapp.com/users/1189522740663816305">
-    <img height="33" src="https://user-images.githubusercontent.com/29790345/184599637-8ba21112-adc2-400a-8931-b071b74fb2a7.png?raw=true" alt="Mwitah | Discord" >
-  </a>&nbsp;&nbsp; -->
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+multi-strategy+trading+bots;cTrader+cBots+%7C+MQL5+EAs+%7C+C%23;Designing+clean+interfaces+and+brands;Backtest+it.+Break+it.+Ship+it." alt="Typing SVG" />
+</a>
 
+<br/>
 
+![Profile views](https://komarev.com/ghpvc/?username=jobmwitah&label=Profile%20views&color=2c5364&style=flat-square)
+![Followers](https://img.shields.io/github/followers/jobmwitah?label=Followers&style=flat-square&color=203a43)
+![Stars](https://img.shields.io/github/stars/jobmwitah?label=Stars&style=flat-square&color=0f2027)
 
-<!-- Profile to views -->
-<p align="center">
-    <img alt="views" title="GitHub profile views" src="https://komarev.com/ghpvc/?username=jobmwitah&color=a177fe&style=for-the-badge"/>
-</p>
+</div>
 
-## 🛠️ My favorite tools
+---
 
-### 👨‍💻 Programming and markup languages
+## 👋 About me
 
-<p>
-<!--     <img alt="c" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"> -->
-<!--     <img alt="c++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"> -->
-    <img alt="html" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-    <img alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-    <img alt="javascript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-    <img alt="typescript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-    <img alt="solidity" src="https://img.shields.io/badge/Solidity-e6e6e6?style=for-the-badge&logo=solidity&logoColor=black">
-</p>
+I design things and I build trading systems. My focus is **algorithmic trading**: turning a market idea into rules, testing it honestly, and running it on the cloud.
 
-### 🧰 Frameworks and libraries
+- 🤖 Building **MetaEq**, a multi-strategy cTrader cBot (11 strategies, shared risk guard, profit lock, restart-safe state)
+- 📈 Trading **NAS100, USDJPY and XAUUSD**
+- 🔁 Porting strategies between **MQL5 and cTrader (cAlgo C#)** so both behave the same
+- 🎨 Designing brands, interfaces and visuals as **MWITAH DESIGNS**
+- 🧪 Exploring how AI can help analyse markets and review trades
 
-<p>
-    <img alt="react" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-    <img alt="nextJs" src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
-    <img alt="redux" src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white">
-    <img alt="nodejs" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-    <img alt="npm" src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white">
-    <img alt="yarn" src="https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white">
-    <img alt="express" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white">
-<!--     <img alt="firebase" src="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black"> -->
-    <img alt="etherjs" src="https://img.shields.io/badge/ethers.js-F16822?style=for-the-badge&logo=ethereum&logoColor=white">
-<!--     <img alt="graphQl" src="https://img.shields.io/badge/Apollo%20GraphQL-311C87?&style=for-the-badge&logo=Apollo%20GraphQL&logoColor=white"> -->
-<!--     <img alt="graph" src="https://img.shields.io/badge/GraphQl-E10098?style=for-the-badge&logo=graphql&logoColor=white"> -->
-    <img alt="chai" src="https://img.shields.io/badge/chai-A30701?style=for-the-badge&logo=chai&logoColor=white">
-    <img alt="mocha" src="https://img.shields.io/badge/mocha-8D6748?style=for-the-badge&logo=mocha&logoColor=white">
-    <img alt="hardhat" src="https://img.shields.io/badge/hardhat-FFD700?style=for-the-badge&logo=hard-hat&logoColor=white">
-    <img alt="bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">
-<!--     <img alt="chakra-ui" src="https://img.shields.io/badge/Chakra--UI-319795?style=for-the-badge&logo=chakra-ui&logoColor=white"> -->
-    <img alt="tailwind" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
-    <img alt="marterialUI" src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white">
-</p>
+---
 
-### 🗄️ Databases, Blockchains and cloud hosting
+## 🛠️ Tech stack
 
-<p>
+<div align="center">
 
-<img alt="mongoDB" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white">
-<img alt="mySql" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white">
-<img alt="eth" src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white">
-<!-- <img alt="heroku" src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white"> -->
-<!-- <img alt="netlify" src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"> -->
-<img alt="vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![cTrader](https://img.shields.io/badge/cTrader-00A3E0?style=for-the-badge&logoColor=white)
+![MQL5](https://img.shields.io/badge/MQL5-2C5364?style=for-the-badge&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-</p>
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
 
+</div>
 
+---
+
+## 🚀 Featured project
+
+<div align="center">
+
+### 🧠 MetaEq: multi-strategy portfolio cBot
+
+</div>
+
+| | |
+|---|---|
+| **Platform** | cTrader Automate (cAlgo C#), runs on cTrader Cloud |
+| **Strategies** | CryptoEdge A/B · IVB · ORB · Trend Pullback A/B · Breakout A/B · Gotobi · NAS100 Monday · Index Fade |
+| **Risk** | Portfolio guard, per-direction trade cap, profit lock on every strategy |
+| **Reliability** | Cloud-safe warm-up, backtest-generated seed, persistent state across restarts |
+
+```text
+Idea  ──►  Rules  ──►  Backtest  ──►  Demo  ──►  Cloud
+```
+
+<div align="center">
+
+[**View the repository →**](https://github.com/jobmwitah/forex-discord-bot)
+
+</div>
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jobmwitah&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&count_private=true" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jobmwitah&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="top languages"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jobmwitah&theme=tokyonight&hide_border=true&background=0f2027" alt="streak"/>
+
+</div>
+
+---
+
+## 🧭 How I approach trading systems
+
+- **Test honestly.** Out-of-sample and walk-forward results beat a pretty equity curve.
+- **Protect first.** Risk limits, profit locks and duplicate-entry guards come before new features.
+- **Keep it independent.** Each strategy runs on its own rules and shared limits cap the total exposure.
+- **Match the original.** A port is only done when it behaves like the source.
+
+---
+
+## 📫 Let's connect
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jobmwitahalgo@proton.me)
+[![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jobmakulii)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-SITE)
+
+<br/>
+
+> *Trading involves risk. Everything here is for education and personal research, not financial advice.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
