@@ -148,6 +148,7 @@ To add a certificate:
 
 <div align="center">
 
+[![Website](https://img.shields.io/badge/Website-0f2027?style=for-the-badge&logo=githubpages&logoColor=white)](https://jobmakulii.github.io)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jobmwitah@gmail.com)
 [![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jobmakulii)
 
