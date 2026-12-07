@@ -8,9 +8,9 @@
 
 <br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=jobmwitah&label=Profile%20views&color=2c5364&style=flat-square)
-![Followers](https://img.shields.io/github/followers/jobmwitah?label=Followers&style=flat-square&color=203a43)
-![Stars](https://img.shields.io/github/stars/jobmwitah?label=Stars&style=flat-square&color=0f2027)
+![Profile views](https://komarev.com/ghpvc/?username=jobmakulii&label=Profile%20views&color=2c5364&style=flat-square)
+![Followers](https://img.shields.io/github/followers/jobmakulii?label=Followers&style=flat-square&color=203a43)
+![Stars](https://img.shields.io/github/stars/jobmakulii?label=Stars&style=flat-square&color=0f2027)
 
 </div>
 
@@ -68,7 +68,7 @@ Idea  ──►  Rules  ──►  Backtest  ──►  Demo  ──►  Cloud
 
 <div align="center">
 
-[**View the repository →**](https://github.com/jobmwitah/forex-discord-bot)
+[**View the repository →**](https://github.com/jobmakulii/forex-discord-bot)
 
 </div>
 
@@ -78,12 +78,12 @@ Idea  ──►  Rules  ──►  Backtest  ──►  Demo  ──►  Cloud
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jobmwitah&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&count_private=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jobmwitah&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jobmakulii&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&count_private=true" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jobmakulii&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="top languages"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jobmwitah&theme=tokyonight&hide_border=true&background=0f2027" alt="streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jobmakulii&theme=tokyonight&hide_border=true&background=0f2027" alt="streak"/>
 
 </div>
 
@@ -102,7 +102,7 @@ Idea  ──►  Rules  ──►  Backtest  ──►  Demo  ──►  Cloud
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jobmwitahalgo@proton.me)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jobmwitah@gmail.com)
 [![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jobmakulii)
 [![Portfolio](https://img.shields.io/badge/Portfolio-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-SITE)
 
