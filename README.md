@@ -91,18 +91,36 @@ ForexFactory  ──►  UTC calendar  ──►  scheduler  ──►  Discord
 
 ---
 
-## 📊 GitHub stats
+## 📜 Certificates
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jobmakulii&theme=github_dark&bg_color=0f2027" alt="GitHub profile summary"/>
+**Prop firm challenge passes & funded-account certificates**
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jobmakulii&theme=github_dark&bg_color=0f2027" alt="GitHub stats"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jobmakulii&theme=github_dark&bg_color=0f2027" alt="Top languages by repository"/>
+<sub>Certificates will be added here as each challenge is passed.</sub>
 
-<br/>
+<!--
+To add a certificate:
+1. Upload the image to the certificates/ folder.
+2. Replace the note above with the card layout below.
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=jobmakulii&theme=github-dark&hide_border=true&background=0f2027" alt="GitHub streak"/>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="certificates/FIRM-challenge.png">
+        <img src="certificates/FIRM-challenge.png" width="100%" alt="FIRM challenge certificate"/>
+      </a>
+      <br/><sub><b>FIRM</b> — Challenge passed</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="certificates/FIRM-funded.png">
+        <img src="certificates/FIRM-funded.png" width="100%" alt="FIRM funded-account certificate"/>
+      </a>
+      <br/><sub><b>FIRM</b> — Funded account</sub>
+    </td>
+  </tr>
+</table>
+-->
 
 </div>
 
