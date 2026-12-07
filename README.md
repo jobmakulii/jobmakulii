@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20JOB%20MAKULII&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Designer%20%C2%B7%20Algo%20Trading%20Developer%20%C2%B7%20Builder&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20JOB%20MAKULII&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systematic%20Trader%20%C2%B7%20Developer%20%C2%B7%20Designer&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+multi-strategy+trading+bots;cTrader+cBots+%7C+MQL5+EAs+%7C+C%23;Designing+clean+interfaces+and+brands;Backtest+it.+Break+it.+Ship+it." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=680&lines=Building+trading+bots+and+Discord+tools;cTrader+cBots+%7C+MQL5+EAs+%7C+Python;Designing+clean+interfaces+and+brands;Backtest+it.+Break+it.+Ship+it." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -18,13 +18,14 @@
 
 ## 👋 About me
 
-I design things and I build trading systems. My focus is **algorithmic trading**: turning a market idea into rules, testing it honestly, and running it on the cloud.
+I'm **Makulii**, a systematic trader and developer based in Kenya. I build the full path from market idea to live execution: the rules, the backtests, the risk limits, the automation, and the Discord tooling that keeps it all visible.
 
-- 🤖 Building **MetaEq**, a multi-strategy cTrader cBot (11 strategies, shared risk guard, profit lock, restart-safe state)
-- 📈 Trading **NAS100, USDJPY and XAUUSD**
-- 🔁 Porting strategies between **MQL5 and cTrader (cAlgo C#)** so both behave the same
-- 🎨 Designing brands, interfaces and visuals as **MWITAH DESIGNS**
-- 🧪 Exploring how AI can help analyse markets and review trades
+- 🤖 Building **MetaEq** — one cTrader cBot running nine independent strategies with a shared risk guard and crash-safe state.
+- 📅 Maintaining **[forex-discord-bot](https://github.com/jobmakulii/forex-discord-bot)** — ForexFactory calendar alerts, T-0 releases and digests, localized in every Discord member's timezone.
+- 🛡️ Building **GuardRails** — an MT5 Discord bot that enforces daily loss caps, position limits and fixed-risk sizing in code.
+- 📡 Running a private cTrader → Discord alert engine for combined CISD + projection setups on M5 and M15.
+- 📈 Trading **NAS100, XAUUSD and USDJPY**; porting systems between **cTrader (C#)** and **MQL5**.
+- 🎨 Designing brands, interfaces and visuals as **MWITAH DESIGNS**.
 
 ---
 
@@ -32,13 +33,22 @@ I design things and I build trading systems. My focus is **algorithmic trading**
 
 <div align="center">
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![cTrader](https://img.shields.io/badge/cTrader-00A3E0?style=for-the-badge&logoColor=white)
-![MQL5](https://img.shields.io/badge/MQL5-2C5364?style=for-the-badge&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Trading & backend**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![MQL5](https://img.shields.io/badge/MQL5-2C5364?style=for-the-badge&logoColor=white)
+![Pine Script](https://img.shields.io/badge/Pine%20Script-131722?style=for-the-badge&logo=tradingview&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Platforms & tools**
+
+![cTrader](https://img.shields.io/badge/cTrader-00A3E0?style=for-the-badge&logoColor=white)
+![MetaTrader 5](https://img.shields.io/badge/MetaTrader%205-0D1B2A?style=for-the-badge&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
@@ -51,19 +61,27 @@ I design things and I build trading systems. My focus is **algorithmic trading**
 
 <div align="center">
 
-### 🧠 MetaEq: multi-strategy portfolio cBot
+### 📅 forex-discord-bot
+
+**ForexFactory economic-calendar alerts for Discord — scheduled in UTC, delivered in each member's local time.**
 
 </div>
 
+Most calendar bots get timezones wrong. ForexFactory renders event times in the requester's timezone, which is useless for scheduled alerts. This bot reads the official weekly JSON feed and its explicit UTC offsets, with an in-tree HTML fallback for dates outside the current week.
+
 | | |
 |---|---|
-| **Platform** | cTrader Automate (cAlgo C#), runs on cTrader Cloud |
-| **Strategies** | CryptoEdge A/B · IVB · ORB · Trend Pullback A/B · Breakout A/B · Gotobi · NAS100 Monday · Index Fade |
-| **Risk** | Portfolio guard, per-direction trade cap, profit lock on every strategy |
-| **Reliability** | Cloud-safe warm-up, backtest-generated seed, persistent state across restarts |
+| **Stack** | Python 3.10+ · discord.py · curl_cffi · BeautifulSoup |
+| **Alerts** | Pre-event reminders at T-60/T-15 · release alert at T-0 · post-release actual-vs-forecast summary |
+| **Digests** | Daily digest and weekly week-ahead digest at per-server times |
+| **Commands** | `/calendar` · `/next` · `/week` · `/pairs` · `/setup` · `/settings` · `/test` |
+| **Delivery** | Multi-server settings, Discord timestamps, no privileged intents |
 
 ```text
-Idea  ──►  Rules  ──►  Backtest  ──►  Demo  ──►  Cloud
+ForexFactory  ──►  UTC calendar  ──►  scheduler  ──►  Discord
+                                       ├─ T-60 / T-15 reminders
+                                       ├─ T-0 release
+                                       └─ daily / weekly digest
 ```
 
 <div align="center">
@@ -78,12 +96,14 @@ Idea  ──►  Rules  ──►  Backtest  ──►  Demo  ──►  Cloud
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jobmakulii&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&count_private=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jobmakulii&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="top languages"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jobmakulii&theme=github_dark&bg_color=0f2027" alt="GitHub profile summary"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jobmakulii&theme=github_dark&bg_color=0f2027" alt="GitHub stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jobmakulii&theme=github_dark&bg_color=0f2027" alt="Top languages by repository"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jobmakulii&theme=tokyonight&hide_border=true&background=0f2027" alt="streak"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=jobmakulii&theme=github-dark&hide_border=true&background=0f2027" alt="GitHub streak"/>
 
 </div>
 
@@ -104,7 +124,6 @@ Idea  ──►  Rules  ──►  Backtest  ──►  Demo  ──►  Cloud
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jobmwitah@gmail.com)
 [![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jobmakulii)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-SITE)
 
 <br/>
 
