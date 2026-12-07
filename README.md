@@ -101,7 +101,7 @@ ForexFactory  ──►  UTC calendar  ──►  scheduler  ──►  Discord
   <tr>
     <td align="center" width="50%">
       <a href="certificates/pip-collector.png">
-        <img src="certificates/pip-colletor.png" width="100%" alt="PipFarm Pip Collector"/>
+        <img src="certificates/pip-collector.png" width="100%" alt="PipFarm Pip Collector"/>
       </a>
       <br/><sub><b>PipFarm</b> — Pip Collector</sub>
     </td>
