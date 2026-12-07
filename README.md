@@ -20,12 +20,11 @@
 
 I'm **Makulii**, a systematic trader and developer based in Kenya. I build the full path from market idea to live execution: the rules, the backtests, the risk limits, the automation, and the Discord tooling that keeps it all visible.
 
-- 🤖 Building **MetaEq** — one cTrader cBot running nine independent strategies with a shared risk guard and crash-safe state.
+- 🤖 Building **MetaEq** — one cTrader cBot running eleven independent strategies with a shared risk guard and crash-safe state.
 - 📅 Maintaining **[forex-discord-bot](https://github.com/jobmakulii/forex-discord-bot)** — ForexFactory calendar alerts, T-0 releases and digests, localized in every Discord member's timezone.
 - 🛡️ Building **GuardRails** — an MT5 Discord bot that enforces daily loss caps, position limits and fixed-risk sizing in code.
 - 📡 Running a private cTrader → Discord alert engine for combined CISD + projection setups on M5 and M15.
-- 📈 Trading **NAS100, XAUUSD and USDJPY**; porting systems between **cTrader (C#)** and **MQL5**.
-- 🎨 Designing brands, interfaces and visuals as **MWITAH DESIGNS**.
+- 🎨 Designing brands, interfaces and visuals.
 
 ---
 
