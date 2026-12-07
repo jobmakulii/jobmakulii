@@ -97,7 +97,16 @@ ForexFactory  ──►  UTC calendar  ──►  scheduler  ──►  Discord
 
 **Prop firm challenge passes & funded-account certificates**
 
-<sub>Certificates will be added here as each challenge is passed.</sub>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="certificates/pip-collector.png">
+        <img src="certificates/pip-colletor.png" width="100%" alt="PipFarm Pip Collector"/>
+      </a>
+      <br/><sub><b>PipFarm</b> — Pip Collector</sub>
+    </td>
+  </tr>
+</table>
 
 <!--
 To add a certificate:
